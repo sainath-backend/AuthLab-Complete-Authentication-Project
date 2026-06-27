@@ -1,1 +1,0 @@
-# AuthLab---Complete-Authentication-Project
